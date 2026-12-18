@@ -1,0 +1,6 @@
+torch
+transformers>=4.46,<5
+numpy
+pandas
+scikit-learn
+matplotlib
